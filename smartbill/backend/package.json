@@ -1,0 +1,27 @@
+{
+  "name": "smartbill-backend",
+  "version": "1.0.0",
+  "description": "SmartBill - GST Billing, Accounting and Inventory Management System Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "db:migrate": "node src/config/runSql.js database/migrations/001_init.sql && node src/config/runSql.js database/migrations/002_auth_security.sql",
+    "db:seed": "node src/config/runSql.js database/seeds/seed.sql",
+    "create-admin": "node src/config/createAdmin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

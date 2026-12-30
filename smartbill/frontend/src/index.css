@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #FDFBF7;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F3EFEA;
+  --color-sidebar: #292524;
+  --color-primary: #C2410C;
+  --color-secondary: #4D7C0F;
+  --color-text: #292524;
+  --color-muted: #6B625D;
+  --color-border: #E7DED5;
+}
+
+.dark {
+  --color-bg: #1C1917;
+  --color-surface: #302A27;
+  --color-surface-alt: #292524;
+  --color-sidebar: #292524;
+  --color-primary: #E07A45;
+  --color-secondary: #86A65A;
+  --color-text: #FAF7F2;
+  --color-muted: #C8BDB5;
+  --color-border: #49403B;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean A4 print styles without animation or dark mode */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
